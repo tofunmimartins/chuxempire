@@ -506,35 +506,36 @@
                         <div class="col-lg-7">
                             <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm border">
                                 <h3 class="fw-bold mb-4">Place Stock Order / Inquiry</h3>
-                                <form action="https://formspree.io/f/maqrgljk" method="POST" onsubmit="event.preventDefault(); alert('Thank you for contacting ChuxEmpire! Our hatchery manager will confirm your order schedule shortly.');">
-                                    <div class="row g-3">
-                                        <div class="col-md-6">
-                                            <label class="form-label fw-semibold">Full Name</label>
-                                            <input type="text" class="form-control" placeholder="John Doe" required>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <label class="form-label fw-semibold">Phone Number</label>
-                                            <input type="tel" class="form-control" placeholder="+234..." required>
-                                        </div>
-                                        <div class="col-md-12">
-                                            <label class="form-label fw-semibold">Select Poultry Product</label>
-                                            <select class="form-select">
-                                                <option selected>Day-Old Broilers</option>
-                                                <option>Day-Old Layers</option>
-                                                <option>Foreign Turkey Poults</option>
-                                                <option>Day-Old Ducks</option>
-                                                <option>Poultry Feed & Accessories</option>
-                                            </select>
-                                        </div>
-                                        <div class="col-12">
-                                            <label class="form-label fw-semibold">Quantity Required / Special Instructions</label>
-                                            <textarea class="form-control" rows="4" placeholder="Specify number of cartons or birds needed, delivery location, etc..."></textarea>
-                                        </div>
-                                        <div class="col-12">
-                                            <button type="submit" class="btn btn-chux-primary w-100 py-3">Submit Order Inquiry</button>
-                                        </div>
-                                    </div>
-                                </form>
+                             <form action="https://formspree.io/f/maqrgljk" method="POST">
+    <div class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label fw-semibold">Full Name</label>
+            <!-- Added name attribute so Formspree receives the data -->
+            <input type="text" name="name" class="form-control" placeholder="John Doe" required>
+        </div>
+        <div class="col-md-6">
+            <label class="form-label fw-semibold">Phone Number</label>
+            <input type="tel" name="phone" class="form-control" placeholder="+234..." required>
+        </div>
+        <div class="col-md-12">
+            <label class="form-label fw-semibold">Select Poultry Product</label>
+            <select name="product" class="form-select">
+                <option value="Day-Old Broilers" selected>Day-Old Broilers</option>
+                <option value="Day-Old Layers">Day-Old Layers</option>
+                <option value="Foreign Turkey Poults">Foreign Turkey Poults</option>
+                <option value="Day-Old Ducks">Day-Old Ducks</option>
+                <option value="Poultry Feed & Accessories">Poultry Feed & Accessories</option>
+            </select>
+        </div>
+        <div class="col-12">
+            <label class="form-label fw-semibold">Quantity Required / Special Instructions</label>
+            <textarea name="message" class="form-control" rows="4" placeholder="Specify number of cartons or birds needed, delivery location, etc..."></textarea>
+        </div>
+        <div class="col-12">
+            <button type="submit" class="btn btn-chux-primary w-100 py-3">Submit Order Inquiry</button>
+        </div>
+    </div>
+</form>
                             </div>
                         </div>
                     </div>
